@@ -1,0 +1,9 @@
+2026-02-10 23:34:42,450 - INFO - Starting TED file download using Selenium
+2026-02-10 23:34:54,315 - ERROR - No TED files found on page
+2026-02-10 23:34:56,538 - INFO - Browser closed
+2026-02-10 23:45:18,875 - INFO - Starting TED file download using Selenium
+2026-02-10 23:59:29,906 - INFO - Starting TED file download using Selenium
+2026-02-10 23:59:34,219 - ERROR - Download failed: 'WebElement' object is not iterable
+2026-02-10 23:59:36,394 - INFO - Browser closed
+2026-02-11 00:01:57,107 - INFO - Starting TED file download using Selenium
+2026-02-11 00:09:49,102 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)': /session/27b06c28ebb499a38afc3581bf568cf7
